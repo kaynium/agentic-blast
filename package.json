@@ -1,0 +1,69 @@
+{
+  "name": "agentic-blast",
+  "version": "0.1.0",
+  "description": "Elegant agentic browser → personalized email blast pipeline for AI builders",
+  "type": "module",
+  "bin": {
+    "agentic-blast": "./dist/cli/index.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "examples",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "dev": "tsx src/cli/index.ts",
+    "blast": "tsx src/cli/index.ts",
+    "build": "tsc",
+    "start": "node dist/cli/index.js",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "agentic",
+    "browser",
+    "playwright",
+    "email",
+    "marketing",
+    "llm",
+    "outreach",
+    "ai"
+  ],
+  "author": "Agentic Blast Contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fokus/agentic-blast.git"
+  },
+  "dependencies": {
+    "chalk": "^5.4.1",
+    "commander": "^13.1.0",
+    "dotenv": "^16.4.7",
+    "nodemailer": "^6.10.0",
+    "openai": "^4.85.4",
+    "ora": "^8.2.0",
+    "playwright": "^1.50.1",
+    "resend": "^4.1.2",
+    "yaml": "^2.7.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "@types/nodemailer": "^6.4.17",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}

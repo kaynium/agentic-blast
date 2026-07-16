@@ -1,0 +1,21 @@
+leads:
+  - id: firecrawl
+    name: Alex
+    email: alex@example.com
+    company: Firecrawl
+    url: https://www.firecrawl.dev
+    notes: Web scraping API for AI agents
+
+  - id: playwright
+    name: Sam
+    email: sam@example.com
+    company: Playwright
+    url: https://playwright.dev
+    notes: Browser automation for reliable E2E and agents
+
+  - id: vercel-ai
+    name: Jordan
+    email: jordan@example.com
+    company: Vercel AI SDK
+    url: https://sdk.vercel.ai
+    notes: TypeScript toolkit for building AI apps

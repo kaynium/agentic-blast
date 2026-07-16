@@ -1,0 +1,21 @@
+campaign:
+  name: AI Builders Outreach
+  tone: builder
+  subjectTemplate: "Quick idea for {{company}} + agentic email flows"
+  bodyTemplate: |
+    <p>Hey {{name}},</p>
+    <p>I've been building <strong>Agentic Blast</strong> — an open-source pipeline
+    where a Playwright agent researches a page, an LLM personalizes outreach,
+    then email goes out via Resend/SMTP with dry-run safety.</p>
+    <p>Hook I noticed around {{company}}: <em>{{hook}}</em></p>
+    <p>If you're shipping agent tooling, I'd love a 10-minute sanity check —
+    or just star the repo if it helps your users move faster.</p>
+    <p>Ship on,<br/>A fellow AI builder</p>
+  unsubscribeUrl: https://example.com/unsubscribe
+
+rateLimitPerMinute: 30
+artifactDir: .blast
+
+research:
+  timeoutMs: 30000
+  maxChars: 8000
